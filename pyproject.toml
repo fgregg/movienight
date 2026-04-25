@@ -1,0 +1,22 @@
+[project]
+name = "movienight"
+version = "0.1.0"
+description = "Personal movie-night recommender CLI"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1",
+    "questionary>=2.0",
+    "requests>=2.31",
+    "platformdirs>=4.0",
+    "apple-notes-parser>=0.1",
+]
+
+[project.scripts]
+movienight = "movienight.cli:cli"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
